@@ -1,0 +1,63 @@
+# Authoritative protocol for every number in the manuscript.
+# Matches Section 4.1.4 of the paper and the runner defaults used for the deposit.
+
+scenario: urban                  # main comparison; candidate_sites = 300
+
+seeds:
+  file: config/seeds.csv
+  count: 30                      # seeds 1-30, identical across all algorithms (paired)
+
+optimizer:
+  name: ESG-NSGA-II
+  population: 80
+  generations: 120
+  evaluations_per_run: 9680      # 80 initial + 80 offspring x 120 generations
+  evaluation_cap: 68400          # hard cap in nsga2.py; the generation limit binds first
+  init: latin_hypercube          # numpy.random.default_rng(seed)
+  repair:
+    sensitivity_step_duty: 0.02
+    sensitivity_step_nodes: 1
+    budget_K: 10
+  adaptive:
+    p_c: "clip(0.70 + 0.25*(1-D), 0.70, 0.95)"   # D = mean normalised crowding distance
+    p_m: "clip(0.01 + 0.19*(1-f), 0.01, 0.20)"   # f = fraction of feasible individuals
+  early_stop:
+    metric: hypervolume
+    min_improvement: 0.001
+    window_generations: 50
+  release: "non-dominated and ESG-feasible only"
+
+baselines:
+  - {name: Standard NSGA-II, constrained_domination: true, repair: true}
+  - {name: Weighted-sum GA, weights: [0.3333, 0.3333, 0.3333]}
+  - {name: Energy-only GA, objective: energy_efficiency_max}
+  - {name: Cost-only GA, objective: total_cost_min}
+  - {name: Random search, sampling: lhs_uniform}
+  - {name: "epsilon-constrained NSGA-II", epsilon: "S_ESG >= threshold as inequality constraint"}
+  - {name: C-TAEA, population_split: [0.5, 0.5]}
+  - {name: "Push and pull search (PPS)", push_phase_generations: 20}
+
+metrics:
+  hypervolume:
+    reference: data/reference_point.json   # one global reference point for all methods
+  igd:
+    reference_front: "non-dominated union of all runs (normalised objective space)"
+  spread: "Delta of Deb et al."
+  feasibility: "fraction of returned solutions meeting the ESG threshold"
+
+statistics:
+  paired_test: wilcoxon_signed_rank
+  multiple_comparison: holm
+  alpha: 0.05
+  omnibus: friedman
+  posthoc: nemenyi
+  ci: "t-based 95% over 30 seeds"
+  effect_size: matched_pairs_rank_biserial
+
+environment:
+  python: "3.13.12"
+  numpy: "2.5.2"
+  scipy: "1.18.1"
+  os: "Windows 11 build 10.0.26200"
+  workers: 12
+  wall_clock_minutes: 10

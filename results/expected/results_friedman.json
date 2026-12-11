@@ -1,0 +1,16 @@
+{
+  "statistic": 178.47896995708152,
+  "p_value": 2.1477505003343143e-34,
+  "mean_ranks": {
+    "Proposed ESG-NSGA-II": 4.766666666666667,
+    "Standard NSGA-II": 3.3,
+    "Weighted-sum GA": 2.816666666666667,
+    "Energy-only GA": 8.216666666666667,
+    "Cost-only GA": 8.616666666666667,
+    "Random search": 7.1,
+    "epsilon-constrained NSGA-II": 3.316666666666667,
+    "C-TAEA": 3.55,
+    "Push and pull search (PPS)": 3.316666666666667
+  },
+  "critical_difference": 1.9608071042302966
+}

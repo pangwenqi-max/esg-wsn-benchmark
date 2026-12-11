@@ -1,0 +1,18 @@
+{
+  "ideal": [
+    -75745432.14043313,
+    139.84325217848823,
+    -0.8610524205205133
+  ],
+  "reference_point": [
+    -75729232.40470335,
+    200.84846884476514,
+    -0.8162259313387247
+  ],
+  "objective_order": [
+    "f1 = -energy_efficiency",
+    "f2 = total_cost",
+    "f3 = -S_ESG"
+  ],
+  "note": "Ideal point (best observed per objective) and the global reference point used for hypervolume. Same reference for every algorithm and seed."
+}

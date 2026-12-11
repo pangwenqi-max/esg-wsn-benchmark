@@ -1,0 +1,17 @@
+parameter,value_used,unit,earlier_assumed_value,source_or_justification
+P_act_mW,6.6,mW,120.0,"TelosB active mode; Hammoudeh et al., Sensors 2021, 21(22):7613, Table 1"
+P_slp_uW,20.1,uW,50.0,"TelosB power-saving mode; Hammoudeh et al., Sensors 2021, Table 1"
+P_elec_mW,52.2,mW,50.0,CC2420 TX 17.4 mA at 3.0 V; RIOT OS TelosB board documentation
+path_loss_exp,3.0,dimensionless,2.0,Urban microcell log-distance exponent 2.7-3.5 (midpoint 3.0)
+embodied_kg_per_node,1.4,kgCO2-eq/node,8.0,"Eliasson et al., arXiv:2105.02082, bottom-up IoT LCA (range 0.6-3.2)"
+mttr_hours,48.0,h,4.0,"Di Rienzo et al., outdoor WSN reliability case study (48 working hours)"
+hardware_cost,99.0,USD/node,95.0,"TelosB commercial price, Sensors 2021, Table 1"
+amp_coeff,1e-09,J/(bit*m^2),1e-09,Model-internal amplifier coefficient; no datasheet equivalent
+ewaste_kg_per_replacement,0.35,kg,0.35,Design parameter (replaced node mass)
+recycle_rate,0.6,dimensionless,0.6,Design parameter (e-waste recovery fraction)
+failure_rate,1e-05,1/h,1e-05,Conservative value; field studies report ~0 failures per node-year
+T_m_hours,168,h,168,Mission window (one week)
+mtbf_hours,8760,h,8760,Conventional MTBF baseline (one year)
+install_cost,18.0,USD/site,18.0,Design parameter
+maintenance_cost_per_visit,45.0,USD/visit,45.0,Design parameter
+K_repair,10,iterations,10,Repair budget of the ESG repair operator (Section 3.6)

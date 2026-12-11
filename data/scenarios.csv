@@ -1,0 +1,4 @@
+scenario,candidate_sites,mean_link_distance_m,energy_price_usd_per_kWh,grid_carbon_kgCO2_per_kWh,labour_cost_usd_per_hour,travel_cost_usd_per_visit,coverage_min,availability_min,data_rate_Mbps,esg_threshold,w_coverage,w_reliability,w_availability,source
+urban,300,45.0,0.14,0.45,28.0,12.0,0.95,0.99,0.5,0.7,0.34,0.33,0.33,Manuscript Table 4; US EIA 2025 commercial average price 13.37 c/kWh for the 0.14 $/kWh entry
+remote,150,180.0,0.32,0.62,42.0,145.0,0.85,0.9,0.2,0.65,0.5,0.25,0.25,Manuscript Table 4
+industrial,200,60.0,0.11,0.51,32.0,8.0,0.98,0.999,2.0,0.75,0.25,0.25,0.5,Manuscript Table 4

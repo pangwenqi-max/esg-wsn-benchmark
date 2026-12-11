@@ -1,0 +1,6 @@
+﻿Variant,Hypervolume,IGD,Spread,Feasibility (%)
+Complete proposed method,0.960 +/- 0.028,0.106 +/- 0.066,0.410 +/- 0.293,100.0 +/- 0.0
+Without ESG repair operator,0.960 +/- 0.028,0.106 +/- 0.066,0.413 +/- 0.292,100.0 +/- 0.0
+Without adaptive parameter control,0.981 +/- 0.017,0.047 +/- 0.010,0.405 +/- 0.322,100.0 +/- 0.0
+Without crowding distance,0.933 +/- 0.048,0.141 +/- 0.102,0.434 +/- 0.186,100.0 +/- 0.0
+Without repair and adaptation,0.981 +/- 0.017,0.048 +/- 0.011,0.420 +/- 0.332,100.0 +/- 0.0

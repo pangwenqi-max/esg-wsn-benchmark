@@ -1,0 +1,4 @@
+﻿Scenario,Max efficiency (bits/J),Min cost ($/node/yr),Env at knee,Social at knee,Gov at knee,Composite at knee,Knee efficiency,Knee cost,Carbon at knee
+urban,75744755,139.8,0.92,0.86,0.80,0.86,75744749,139.8,6.7
+remote,30297125,145.6,0.96,0.98,0.87,0.94,28715014,193.2,0.1
+industrial,no feasible solution
