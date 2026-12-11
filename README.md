@@ -2,7 +2,7 @@
 
 **Manuscript:** *ESG-Constrained Resource Allocation for Wireless Sensor Networks: A Feasibility-First Multi-Objective Framework*
 **Package version:** 1.0 (December 2026)
-**DOI:** `10.5281/zenodo.XXXXXXX` — *(replace after the Zenodo deposit is published)*
+**DOI:** [10.5281/zenodo.25078960](https://doi.org/10.5281/zenodo.25078960) (concept) · version DOI `10.5281/zenodo.25078961`
 **Code archive:** https://github.com/pangwenqi-max/esg-wsn-benchmark
 
 ---
